@@ -1,0 +1,14 @@
+public class main{
+    public static void main(String[]args){
+        int r = 16;
+        int s = 18;
+        if (r + s > 40) {
+            System.out.println("r + s is greater than 40");
+        }
+        
+    }
+}
+
+13is odd
+
+=== Code Execution Successful ===
